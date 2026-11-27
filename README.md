@@ -8,7 +8,6 @@
 > 
 > remote control을 자주 사용하는 유저라면, 세션 관리도 편하게 할 수 있어요!
 >
-> Codex, AGY 지원 예정
 
 <p>
   <img src="docs/images/permission.png" width="330" alt="허락 요청 말풍선">
